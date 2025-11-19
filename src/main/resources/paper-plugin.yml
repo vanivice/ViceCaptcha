@@ -1,0 +1,4 @@
+name: ViceCaptcha
+version: '${project.version}'
+main: com.minecraft.plugin.captcha.ViceCaptcha
+api-version: '1.21'
